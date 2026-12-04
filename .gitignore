@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Local databases / runtime files
+slotbook.db
+*.log
+
+# Secrets — never commit these
+.env
+.env.local
